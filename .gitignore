@@ -1,5 +1,10 @@
 .venv/
 __pycache__/
 *.py[cod]
+.pytest_cache/
 .ipynb_checkpoints/
 .DS_Store
+# MRI datasets (keep raw and processed data out of Git)
+data/raw/
+data/processed/
+data/interim/
